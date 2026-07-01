@@ -1,7 +1,14 @@
 import java.util.Random;
+import java.util.Scanner;
 
 class Heads_Tails{
     public static void main(String args[]){
+        
+        System.out.print("Who are you?\n>");
+        Scanner scanner = new Scanner(System.in);
+        String name = scanner.next();
+        System.out.println("Hello, " + name + "!");
+
         int h = 0, t = 0;
         Random random = new Random();
         
